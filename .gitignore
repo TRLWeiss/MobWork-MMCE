@@ -1,0 +1,24 @@
+# Gradle / IDE
+.gradle/
+build/
+out/
+.idea/
+*.iml
+
+# Local runtimes and downloaded upstream material
+.jdks/
+libs/
+upstream/
+
+# Minecraft development instances
+run/
+run-server/
+dist/
+crash-reports/
+logs/
+
+# Planning and local workspace files
+task_plan.md
+findings.md
+progress.md
+.DS_Store

@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "mobworkmmce",
+    "name": "Mob Work for MMCE",
+    "description": "Adds active mob-work recipe requirements and a workstation component to Modular Machinery: Community Edition.",
+    "version": "${version}",
+    "mcversion": "1.12.2",
+    "authorList": ["OpenAI Codex"],
+    "dependencies": ["modularmachinery"]
+  }
+]

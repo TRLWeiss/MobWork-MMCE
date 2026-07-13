@@ -1,0 +1,3 @@
+tile.mobworkmmce.workstation.name=生物工作站
+craftcheck.failure.mobworkmmce.mob_worker=正在等待指定生物主动工作
+component.missing.mobworkmmce.workstation=机器结构中缺少生物工作站

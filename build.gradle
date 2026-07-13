@@ -1,0 +1,58 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '5.1.+'
+}
+
+version = '1.0.0'
+group = 'io.github.mobworkmmce'
+archivesBaseName = 'MobWork-MMCE'
+
+sourceCompatibility = targetCompatibility = JavaVersion.VERSION_1_8
+
+minecraft {
+    mappings channel: 'stable', version: '39-1.12'
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            mods { mobworkmmce { source sourceSets.main } }
+        }
+        server {
+            workingDirectory project.file('run-server')
+            property 'forge.logging.console.level', 'info'
+            mods { mobworkmmce { source sourceSets.main } }
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://cursemaven.com' }
+    maven { url = 'https://maven.blamejared.com/' }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2860'
+    implementation fg.deobf('curse.maven:modularmachinery-community-edition-817377:7372951')
+    runtimeOnly fg.deobf('curse.maven:mixin-booter-419286:7049694')
+    runtimeOnly 'CraftTweaker2:CraftTweaker2-MC1120-Main:1.12-4.1.20.700'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+jar {
+    manifest.attributes(
+        'Specification-Title': 'MobWork MMCE',
+        'Specification-Vendor': 'MobWork MMCE',
+        'Specification-Version': '1',
+        'Implementation-Title': project.name,
+        'Implementation-Version': project.version
+    )
+}
+
+jar.finalizedBy('reobfJar')
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.matching { it.name == 'runClient' || it.name == 'runServer' }.configureEach {
+    executable = file('.jdks/zulu8.62.0.19-ca-jdk8.0.332-macosx_aarch64/zulu-8.jdk/Contents/Home/bin/java').absolutePath
+}

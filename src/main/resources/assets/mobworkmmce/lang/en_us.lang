@@ -1,0 +1,3 @@
+tile.mobworkmmce.workstation.name=Mob Workstation
+craftcheck.failure.mobworkmmce.mob_worker=Waiting for the required mob to actively work
+component.missing.mobworkmmce.workstation=The machine structure needs a Mob Workstation
