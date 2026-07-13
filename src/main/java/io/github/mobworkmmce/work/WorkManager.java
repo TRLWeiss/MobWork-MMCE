@@ -28,7 +28,12 @@ public final class WorkManager {
     static final String TAG_WORK_Z = "MobWorkMMCEZ";
     static final String TAG_WARMUP = "MobWorkMMCEWarmup";
     static final String TAG_HURT_UNTIL = "MobWorkMMCEHurtUntil";
-    private static final int LEASE_TICKS = 8;
+    /**
+     * MMCE backs its idle recipe search off from 20 to 100 ticks. The lease must
+     * survive that entire gap, otherwise warmup is reset between recipe checks
+     * even though the mob has reached the workstation and is visibly working.
+     */
+    static final int LEASE_TICKS = 140;
 
     private WorkManager() {}
 
