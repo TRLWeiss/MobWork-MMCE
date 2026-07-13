@@ -48,6 +48,7 @@ Mob Work for MMCE 是一个适用于 Minecraft 1.12.2 的 [Modular Machinery: Co
 - Modular Machinery: Community Edition 2.3.2
 - MixinBooter 10.7 或更高版本
 - CraftTweaker 4.1.20
+- 客户端：[JEI 4.16.1.1013 或更高版本](https://www.curseforge.com/minecraft/mc-mods/jei/files/5846804)（MMCE 蓝图界面会直接使用 JEI 的渲染类）
 
 ### 已完成的验证
 
@@ -107,6 +108,7 @@ Parameters:
 - Modular Machinery: Community Edition 2.3.2
 - MixinBooter 10.7 or newer
 - CraftTweaker 4.1.20
+- Client: [JEI 4.16.1.1013 or newer](https://www.curseforge.com/minecraft/mc-mods/jei/files/5846804) (MMCE's blueprint GUI directly uses JEI renderer classes)
 
 ### Verification
 
